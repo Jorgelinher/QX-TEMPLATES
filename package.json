@@ -1,0 +1,29 @@
+{
+  "name": "qx-plantillas-inteligentes",
+  "version": "1.0.0",
+  "description": "Ecommerce completo para vender las 10 plantillas empresariales inteligentes de QX",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3005",
+    "build": "next build",
+    "start": "next start -p 3005",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.2.15",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tailwindcss": "3.4.0",
+    "autoprefixer": "10.4.19",
+    "postcss": "8.4.39",
+    "framer-motion": "^9.0.0",
+    "lucide-react": "0.400.0",
+    "@clerk/nextjs": "4.29.3",
+    "stripe": "14.21.0",
+    "react-hot-toast": "2.4.1"
+  },
+  "devDependencies": {
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.15"
+  }
+}
